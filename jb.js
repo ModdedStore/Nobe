@@ -47,7 +47,7 @@ function finishUI(ok) {
   const m = document.getElementById("msg");
   if (m)
     m.textContent = ok
-      ? "تم التعديل بنجاح"
+      ? "تم التعديل بنجاح — GAGANOBE"
       : armedEver
         ? "اضغط تحديث لإعادة المحاولة"
         : "حدّث الصفحة وشغّل GagaNobe مجددًا";

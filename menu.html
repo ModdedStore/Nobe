@@ -62,9 +62,10 @@
     <p class="sub">PS4 13.02–14.02</p>
     <p id="file-status" class="missing"></p>
     <div class="grid">
-      <button class="hen" onclick="run('GagaNobe.bin')">تشغيل GagaNobe للاختبار</button>
+      <button id="run-gaganobe" class="hen" onclick="run('GagaNobe.bin')">تشغيل GAGANOBE — تم التعديل بنجاح</button>
       <button onclick="run('0')">كسر الحماية دون Payload</button>
       <button onclick="location.reload()">تحديث الصفحة</button>
+      <button onclick="window.close()">إغلاق صفحة التشغيل</button>
     </div>
     <a class="back" href="../index.html">العودة للرئيسية</a>
   </main>
@@ -79,9 +80,10 @@
     })).then(function (missing) {
       missing = missing.filter(function (name) { return name; });
       statusEl.textContent = missing.length
-        ? 'ملف غير موجود: ' + missing.join('، ')
+        ? 'ملف غير موجود: ' + missing.join('، ') + ' — عالج الملف ثم حدّث الصفحة.'
         : 'GagaNobe جاهز للاختبار.';
       statusEl.className = missing.length ? 'missing' : 'sub';
+      document.getElementById('run-gaganobe').disabled = missing.length > 0;
     });
 
     function run(payload) {

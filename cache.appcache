@@ -1,11 +1,11 @@
 CACHE MANIFEST
 # rev 20261224-gaganobe-arabic
 
-index.html #8363aadf9d90a2e1ccfc5edb4a53e45463506678e77eb5e767c849daebba24d5
+index.html
 menu.html
-jb.html #22dace583ef18b0a4b8fca0d866262a8eb7e5f36f0b47dfdfd96a37574d451e7
+jb.html
 gaganobe-logo.svg
-jb.js #3e7a3519d4f27a67c35ca471a782c9e260b0e950d7af47c8344e08b4b89c71ca
+jb.js
 core.js #a76c52afbc19b05d176be2059048a3c6a4fb61db084d56434cef2b17da00b2b3
 mem.js #ee5e52ea8c7ac349f3df4249e6245c6bb41aa9482081b452e629e589dead3b11
 int64.js #611da6a52da5ecf970a3718ab2a4561d3992c655c55342d066d12a9a50554f34

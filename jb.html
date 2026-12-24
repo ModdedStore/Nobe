@@ -101,6 +101,16 @@
         color: #e6ebf2;
         text-decoration: none;
       }
+      #home button {
+        min-height: 42px;
+        margin: 8px 4px 0;
+        padding: 8px 18px;
+        border: 1px solid #26303b;
+        border-radius: 8px;
+        background: #151a21;
+        color: #e6ebf2;
+        font: inherit;
+      }
       body.done #home,
       body.fail #home {
         display: block;
@@ -169,8 +179,13 @@
       /><b>GAGANOBE</b>
     </div>
     <div id="spin"></div>
-    <div id="msg">جارٍ تشغيل GagaNobe... اضغط تحديث عند ظهور أي مشكلة</div>
-    <div id="home" dir="rtl"><a href="menu.html">القائمة الرئيسية — GAGANOBE</a></div>
+    <div id="msg">جارٍ تشغيل GAGANOBE... تم التعديل بنجاح</div>
+    <div id="home" dir="rtl">
+      <a href="menu.html">القائمة الرئيسية — GAGANOBE</a>
+      <br>
+      <button type="button" onclick="location.reload()">إعادة المحاولة</button>
+      <button type="button" onclick="location.replace('index.html')">العودة للرئيسية</button>
+    </div>
     <div id="wrap">
       <div id="state"></div>
       <div id="out"></div>
