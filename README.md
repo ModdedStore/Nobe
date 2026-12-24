@@ -2,7 +2,7 @@
 
 A static, offline-capable PS4 jailbreak host. It runs a WebKit exploit in the
 console's browser, escalates through a kernel primitive, applies a per-firmware
-kernel patch, and loads a payload (GoldHEN).
+kernel patch, and loads the GagaNobe test payload.
 
 ## Supported firmware
 
@@ -24,14 +24,14 @@ only the firmwares above are treated as supported by the landing page.
    via AppCache.
 3. It then redirects to `jb.html`, which loads `jb.js` and runs the exploit:
    WebKit stage -> kernel escalation -> per-firmware kpatch -> payload.
-4. GoldHEN is loaded from `goldhen.bin`.
+4. GagaNobe is loaded from `GagaNobe.bin`.
 
 ## USB fallback
 
 If the network fetch of the payload fails, the host falls back to reading
-`payload.bin` or `goldhen.bin` from the root of a USB drive (`/mnt/usb0`). This
+`payload.bin` or `GagaNobe.bin` from the root of a USB drive (`/mnt/usb0`). This
 is a safety net only: the normal HTTP path is unchanged and used first. Format
-the drive as FAT32 and place `goldhen.bin` at its root before running the
+the drive as FAT32 and place `GagaNobe.bin` at its root before running the
 jailbreak.
 
 ## Files
@@ -43,7 +43,7 @@ jailbreak.
 | `ps4_offsets.js` | Per-firmware kernel RVAs, kpatch and payload names |
 | `core.js`, `mem.js`, `int64.js`, `rpc_worker.js` | WebKit exploit helpers |
 | `patches/*.bin` | Per-firmware kernel patches |
-| `goldhen.bin` | Payload (GoldHEN) |
+| `GagaNobe.bin` | GagaNobe test payload |
 | `cache.appcache` | Offline cache manifest |
 
 ## Offline use

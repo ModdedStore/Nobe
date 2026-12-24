@@ -47,10 +47,10 @@ function finishUI(ok) {
   const m = document.getElementById("msg");
   if (m)
     m.textContent = ok
-      ? "DONE"
+      ? "تم التعديل بنجاح — نسخة تجريبية"
       : armedEver
-        ? "اضغط Refresh لإعادة المحاولة"
-        : "Refresh the page and run again";
+        ? "اضغط تحديث لإعادة المحاولة"
+        : "حدّث الصفحة وشغّل GagaNobe مجددًا";
   document.body.className = ok ? "done" : "fail";
 }
 function renderLine(l) {
